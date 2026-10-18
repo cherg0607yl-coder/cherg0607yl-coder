@@ -6,8 +6,6 @@ I'm still figuring out exactly where I want to go with tech — and I think that
 
 I've had the chance to explore some of these intersections through my projects so far, and I'm always excited to learn more and try something new. Feel free to look around and check out some of the things I've been working on!
 
-Always looking forward to learning and connecting!
-
 <!--
 **cherg0607yl-coder/cherg0607yl-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
