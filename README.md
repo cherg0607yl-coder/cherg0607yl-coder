@@ -1,11 +1,3 @@
-## Hi, I'm Yutian! 🌱
-
-I'm an undergraduate student at UNC–Chapel Hill studying Computer Science (B.S.) and Data Science (B.S.), with a minor in Health and Society (under the Sociology Department at UNC). I expect to graduate on Spring 2029.
-
-I'm especially curious about AI/ML, human-centered computing, and bioinformatic/computational biology. I'm particularly interested in exploring how AI/ML can connect with social sciences and biology in an interdisciplinary approach.
-
-I've had the chance to explore some of these intersections through my projects so far, and I'm always excited to learn more and try something new. Feel free to look around and check out some of the things I've been working on!
-
 <!--
 **cherg0607yl-coder/cherg0607yl-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
